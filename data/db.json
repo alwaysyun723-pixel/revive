@@ -1040,6 +1040,27 @@
   ],
   "accessLogs": [
     {
+      "sessionId": "sess-clinic-3943-1796536483034-oa3x",
+      "clinicSlug": "clinic-3943",
+      "clinicName": "톤즈의원 강남역점",
+      "directorName": "대표원장",
+      "deviceType": "PC",
+      "startedAt": "2026-12-06T05:54:43.247Z",
+      "lastActiveAt": "2026-12-06T05:54:43.247Z",
+      "totalDwellSeconds": 1,
+      "tabDwellSeconds": {
+        "home": 1,
+        "overview": 0,
+        "events": 0,
+        "packages": 0,
+        "calculator": 0
+      },
+      "tabSequence": [
+        "home"
+      ],
+      "clickedItems": []
+    },
+    {
       "sessionId": "sess-clinic-9258-1796454970326-9icg",
       "clinicSlug": "clinic-9258",
       "clinicName": "나야의원",

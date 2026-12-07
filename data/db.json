@@ -1040,6 +1040,27 @@
   ],
   "accessLogs": [
     {
+      "sessionId": "sess-drevers-gn-1796687958724-73dp",
+      "clinicSlug": "drevers-gn",
+      "clinicName": "닥터에버스 강남점",
+      "directorName": "대표원장",
+      "deviceType": "PC",
+      "startedAt": "2026-12-07T23:59:18.946Z",
+      "lastActiveAt": "2026-12-07T23:59:18.946Z",
+      "totalDwellSeconds": 1,
+      "tabDwellSeconds": {
+        "home": 1,
+        "overview": 0,
+        "events": 0,
+        "packages": 0,
+        "calculator": 0
+      },
+      "tabSequence": [
+        "home"
+      ],
+      "clickedItems": []
+    },
+    {
       "sessionId": "sess-clinic-3943-1796608941472-i8ld",
       "clinicSlug": "clinic-3943",
       "clinicName": "톤즈의원 강남역점",

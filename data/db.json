@@ -1040,6 +1040,27 @@
   ],
   "accessLogs": [
     {
+      "sessionId": "sess-clinic-9258-1796688461257-hvaf",
+      "clinicSlug": "clinic-9258",
+      "clinicName": "나야의원",
+      "directorName": "대표원장",
+      "deviceType": "PC",
+      "startedAt": "2026-12-08T00:07:41.520Z",
+      "lastActiveAt": "2026-12-08T00:07:41.520Z",
+      "totalDwellSeconds": 1,
+      "tabDwellSeconds": {
+        "home": 1,
+        "overview": 0,
+        "events": 0,
+        "packages": 0,
+        "calculator": 0
+      },
+      "tabSequence": [
+        "home"
+      ],
+      "clickedItems": []
+    },
+    {
       "sessionId": "sess-drevers-gn-1796687958724-73dp",
       "clinicSlug": "drevers-gn",
       "clinicName": "닥터에버스 강남점",
